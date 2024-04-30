@@ -96,6 +96,7 @@ Check out the following methods:
 
     // Here's another good one: To get number of things in the ArrayList:
     favoriteThings.size();
+    System.out.println("favoriteThings.size() = " + favoriteThings.size());
 ```
 
 > **Knowledge Check**: What are the advantages of using an `ArrayList` over an array?

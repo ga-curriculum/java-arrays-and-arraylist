@@ -26,11 +26,12 @@ Let's take a look at some basic things you can do with an array.
 Note that indexing (getting or setting the item based on its position in the array) and determining the length of the array have built-in syntax, while some less fundamental operations are performed by using methods on the `Arrays` object. This is similar to adding two numbers together by writing `a + b`, but using methods on the `Math` object to do more esoteric things like rounding.
 
 ```java
-  import java.util.Arrays;
+import java.util.Arrays;
 
-  class ArrayManipulationDemo {
+class ArrayManipulationDemo {
+    public static void main(String[] args) {
         // Initialize array:
-        int[] primeNumbers = {5,3,11,7,2}; // next 13, 17, 19, 23
+        int[] primeNumbers = { 5, 3, 11, 7, 2 }; // next 13, 17, 19, 23
 
         // Get the element at a specified index:
         int firstPrime = primeNumbers[0];
@@ -44,7 +45,7 @@ Note that indexing (getting or setting the item based on its position in the arr
         System.out.println(Arrays.toString(primeNumbers));
 
         // Get its length:
-        System.out.println(primeNumbers.length); // it's a constant, not a method (we'll talk about this later)
+        System.out.println(primeNumbers.length); // it's a property, not a method (we'll talk about this later)
 
         // See if value is found in array, returns -1 if not found.
         // Note: binarySearch() only works if the array is sorted:
@@ -52,10 +53,11 @@ Note that indexing (getting or setting the item based on its position in the arr
         System.out.println("index of 11: " + indexOf11);
 
         // Check: how to get the value?
-        // if(indexOf11 >= 0) {
+        if(indexOf11 >= 0) {
             System.out.println("looking for 11, found value: " + primeNumbers[indexOf11]);
-        // }
-  }
+        }
+    }
+}
 ```
 
 #### Error Checking
@@ -67,11 +69,11 @@ Now, what if we searched for a value that isn't in the array? Let's see if `10` 
 ```java
 int[] primeNumbers = {5,3,11,7,2};
 
-int indexOf10 = Arrays.binarySearch( primeNumbers, 10 );
-System.out.println( "index of 10: " + indexOf10 );
-	// if(indexOf10 >= 0) {
-		System.out.println("looking for 10, found value: " + primeNumbers[indexOf10]);
-	// }
+int indexOf10 = Arrays.binarySearch(primeNumbers, 10);
+System.out.println("index of 10: " + indexOf10);
+if (indexOf10 >= 0) {
+  System.out.println("looking for 10, found value: " + primeNumbers[indexOf10]);
+}
 ```
 
 An exception is thrown when the computer is asked to do something it can't do, like accessing index `-1` or `4` in a four-element array. Exceptions bubble up and, unless caught (which we'll talk about in a later lesson), cause the program to quit.
