@@ -1,4 +1,4 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/hero.png)
+# ![[tktk Module Name] - tktk Microlesson Name](./assets/arrays-and-arraylist-practice.png)
 
 **Learning objective:** By the end of this lesson, students will be able to develop and apply Java methods to handle arrays and `ArrayLists`
 

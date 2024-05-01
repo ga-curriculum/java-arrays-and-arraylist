@@ -1,4 +1,4 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/hero.png)
+# ![[tktk Module Name] - tktk Microlesson Name](./assets/collections.png)
 
 **Learning objective:** By the end of this lesson, students will be able to demonstrate how to initialize, modify, and use the dynamic resizing capabilities of ArrayLists for data management. 
 

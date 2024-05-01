@@ -1,4 +1,4 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/hero.png)
+# ![[tktk Module Name] - tktk Microlesson Name](./assets/creating-arrays.png)
 
 **Learning objective:** By the end of this lesson, students will be able to create and manipulate arrays by declaring, initializing, and access elements. 
 

@@ -1,4 +1,4 @@
-# ![[tktk Module Name]](./assets/tktk-hero.png)
+# ![arrays and array lists](./assets/java-arrays-and-arraylists-header.png)
 
 ## About
 
@@ -6,9 +6,7 @@ Acquired the skills to create and manipulate arrays and array lists, as well as 
 
 ## Prerequisites
 
-- tktk
-- tktk
-- tktk
+- None.
 
 ## Content
 
