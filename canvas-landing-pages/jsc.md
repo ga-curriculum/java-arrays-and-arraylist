@@ -1,4 +1,4 @@
-# ![arrays and array lists](./assets/java-arrays-and-arraylists-header.png)
+# ![arrays and array lists](../assets/java-arrays-and-arraylists-header.png)
 
 ## About
 
