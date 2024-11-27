@@ -1,23 +1,23 @@
-# ![arrays and array lists](../assets/java-arrays-and-arraylists-header.png)
+<h1>
+  <span class="prefix"></span>
+  <span class="headline">Java Arrays and ArrayList</span>
+</h1>
 
 ## About
 
-Acquired the skills to create and manipulate arrays and array lists, as well as utilize for loops to efficiently iterate over collections, enhancing their ability to manage and traverse data structures in their programs.
+tktk Write a short but descriptive summary of the content in this module.
 
 ## Content
 
-| Lesson | Time | Learning Objectives |
-| ------ |:----------:|:------ |
-| [Creating Arrays](../creating-arrays/README.md) | 20 min | Create and manipulate arrays by declaring, initializing, and accessing elements. |
-| [Manipulating Arrays](../manipulating-arrays/README.md)| 10 min | Apply basic array manipulation using both indexing and arrays class method. |
-| [Collections](../collections/README.md) | 25 min | Demonstrate how to initialize, modify, and use the dynamic resizing capabilities of ArrayLists for data management.  |
-| [Iterating Through a List](../iterating-through-a-list/README.md) | 15 min | Manipulate elements within arrays and array lists focusing on list navigation and data handling. |
-| [Arrays and Array Lists Practice](../arrays-and-lists-practice/README.md) | 20 min | Develop and apply Java methods to handle arrays and ArrayLists.  |
+| Lesson | Est. Delivery Time | Skills |
+| ------ |:------------------:| ------ |
+| [Creating Arrays](../creating-arrays/README.md) | 20 min | tktk |
+| [Manipulating Arrays](../manipulating-arrays/README.md)| 10 min | tktk |
+| [Collections](../collections/README.md) | 25 min | tktk |
+| [Iterating Through a List](../iterating-through-a-list/README.md) | 15 min | tktk |
+| [Arrays and Array Lists Practice](../arrays-and-lists-practice/README.md) | 20 min | tktk |
 | **Total content**  | 90 min |  |
 
-## Resources
+## References
 
-- [Oracle Java Docs: Arrays](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html)
-- [Oracle Java Docs: The `for` Statement](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/for.html)
-- [CodingBat: Array Code Practice](https://codingbat.com/java/Array-1)
-- [Autoboxing](https://docs.oracle.com/javase/tutorial/java/data/autoboxing.html)
+📖 [Reference Materials](../references/README.md)

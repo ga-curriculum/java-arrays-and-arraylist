@@ -1,8 +1,11 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/manipulating-arrays.png)
+<h1>
+  <span class="headline">Java Arrays and ArrayList</span>
+  <span class="subhead">Manipulating Arrays</span>
+</h1>
 
-**Learning objective:** By the end of this lesson, students will be able to apply basic array manipulations using both indexing and the arrays class method. 
+**Learning objective:** By the end of this lesson, students will be able to apply basic array manipulations using both indexing and the arrays class method.
 
-## Demo: Manipulating Arrays (15 min)
+## Manipulating arrays (15 min)
 
 Arrays can also be created and initialized with one statement. The length of the array is automatically determined by the number of elements inside the curly braces.
 
@@ -19,7 +22,7 @@ Arrays can also be created and initialized with one statement. The length of the
   }
 ```
 
-#### Manipulating Basic Arrays
+### Manipulating basic arrays
 
 Let's take a look at some basic things you can do with an array.
 
@@ -45,7 +48,8 @@ class ArrayManipulationDemo {
         System.out.println(Arrays.toString(primeNumbers));
 
         // Get its length:
-        System.out.println(primeNumbers.length); // it's a property, not a method (we'll talk about this later)
+        System.out.println(primeNumbers.length);
+        // it's a property, not a method (we'll talk about this later)
 
         // See if value is found in array, returns -1 if not found.
         // Note: binarySearch() only works if the array is sorted:
@@ -60,7 +64,7 @@ class ArrayManipulationDemo {
 }
 ```
 
-#### Error Checking
+### Error checking
 
 Now, what if we searched for a value that isn't in the array? Let's see if `10` is a prime number.
 
@@ -80,6 +84,4 @@ An exception is thrown when the computer is asked to do something it can't do, l
 
 It's important to consider when the results of our actions might throw an exception and add checks as needed.
 
-> **Knowledge Check**: If an array is five elements long, what happens if we look for `myArray[5]`?
-
-_Written by Kristen Tonga_
+> ❓ If an array is five elements long, what happens if we look for `myArray[5]`?
