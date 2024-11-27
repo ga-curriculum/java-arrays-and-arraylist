@@ -18,9 +18,34 @@ repo {
 
 courses {
   new {
+    name = "jcd"
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.setup
+      mls.creatingArrays
+      mls.manipulatingArrays
+      mls.collections
+      mls.iteratingThroughAList
+      mls.arraysAndListsPractice
+    }
+  }
+  new {
+    name = "jsc"
+    microlessons {
+      // add microlessons here, in the order they should be delivered
+      mls.setup
+      mls.creatingArrays
+      mls.manipulatingArrays
+      mls.collections
+      mls.iteratingThroughAList
+      mls.arraysAndListsPractice
+    }
+  }
+  new {
     name = "fallback"
     microlessons {
       // add microlessons here, in the order they should be delivered
+      mls.setup
       mls.creatingArrays
       mls.manipulatingArrays
       mls.collections

@@ -11,6 +11,7 @@ tktk Write a short but descriptive summary of the content in this module.
 
 | Lesson | Est. Delivery Time | Skills |
 | ------ |:------------------:| ------ |
+| [Setup](./setup/README.md) | 10 min | Set up the development environment. |
 | [Creating Arrays](../creating-arrays/README.md) | 20 min | tktk |
 | [Manipulating Arrays](../manipulating-arrays/README.md)| 10 min | tktk |
 | [Collections](../collections/README.md) | 25 min | tktk |
