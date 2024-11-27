@@ -17,8 +17,6 @@ Create the project in the <code class="filepath">~/code/ga/lectures</code> direc
 
 Choose the **Maven** build system option.
 
-Choose the **Maven** build system option.
-
 Ensure the JDK used is **temurin-17**. This should be the default setting when starting a new project. If it's not, alert your instructor.
 
 Ensure that the **Add sample code** option is not checked.
