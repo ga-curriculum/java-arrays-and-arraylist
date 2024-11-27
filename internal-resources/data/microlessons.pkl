@@ -1,0 +1,39 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+// Add microlessons here, in the order they should be delivered
+
+creatingArrays = new Template.Microlesson {
+  friendlyName = "Creating Arrays"
+  dirName = "creating-arrays"
+  type = "Content"
+  videoUrl = ""
+}
+
+manipulatingArrays = new Template.Microlesson {
+  friendlyName = "Manipulating Arrays"
+  dirName = "manipulating-arrays"
+  type = "Content"
+  videoUrl = ""
+}
+
+collections = new Template.Microlesson {
+  friendlyName = "Collections"
+  dirName = "collections"
+  type = "Content"
+  videoUrl = ""
+}
+
+iteratingThroughAList = new Template.Microlesson {
+  friendlyName = "Iterating Through a List"
+  dirName = "iterating-through-a-list"
+  type = "Content"
+  videoUrl = ""
+}
+
+arraysAndListsPractice = new Template.Microlesson {
+  friendlyName = "Arrays and Lists Practice"
+  dirName = "arrays-and-lists-practice"
+  type = "Content"
+  videoUrl = ""
+}
+

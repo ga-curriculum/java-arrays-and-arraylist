@@ -1,8 +1,11 @@
-# ![[tktk Module Name] - tktk Microlesson Name](./assets/collections.png)
+<h1>
+  <span class="headline">Java Arrays and ArrayList</span>
+  <span class="subhead">Collections</span>
+</h1>
 
-**Learning objective:** By the end of this lesson, students will be able to demonstrate how to initialize, modify, and use the dynamic resizing capabilities of ArrayLists for data management. 
+**Learning objective:** By the end of this lesson, students will be able to demonstrate how to initialize, modify, and use the dynamic resizing capabilities of ArrayLists for data management.
 
-## Demo: Problems With Arrays (10 min)
+## Problems with arrays (10 min)
 
 What if we decide we want an array to include four things instead of three? For example, let's go back to our `favoriteThings` array and add `"chocolate"` as the fourth favorite thing:
 
@@ -32,15 +35,13 @@ Why? As mentioned, arrays are fixed in size. To add `"chocolate"` as a fourth it
 
 Fortunately, Java has provided something better: **collections**.
 
-----
-
-## Demo: Collections (15 min)
+## Collections (15 min)
 
 Collections not only provide us with more convenience methods — allowing us to do more things with the data we have — they also **increase in size automatically** if needed.
 
 Just like data types, we can use many different collection classes, each of which provides some distinct functionality. But for today, we'll focus on just one of them: `ArrayList`.
 
-#### `ArrayList`
+### `ArrayList`
 
 Let's take the array we made of favorite things and convert it into an `ArrayList`:
 
@@ -61,7 +62,7 @@ Note that the data type of each element is defined in angle brackets, `<>`. This
 
 If you want to make an `ArrayList` of a primitive type, you need to use a "boxed" version of that type in the angle brackets. For example, if you want to store data of type `int`, you would use an `ArrayList<Integer>`.
 
-#### Manipulating an `ArrayList`
+### Manipulating an `ArrayList`
 
 An `ArrayList` is an object with methods, which makes it much easier to manipulate than a simple array.
 
@@ -99,6 +100,4 @@ Check out the following methods:
     System.out.println("favoriteThings.size() = " + favoriteThings.size());
 ```
 
-> **Knowledge Check**: What are the advantages of using an `ArrayList` over an array?
-
-_Written by Kristen Tonga_
+> ❓ What are the advantages of using an `ArrayList` over an array?
