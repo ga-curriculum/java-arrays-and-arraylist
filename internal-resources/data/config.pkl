@@ -22,11 +22,10 @@ courses {
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.setup
-      mls.creatingArrays
-      mls.manipulatingArrays
-      mls.collections
+      mls.arrays
+      mls.arrayLists
       mls.iteratingThroughAList
-      mls.arraysAndListsPractice
+      mls.arraysAndArrayListsPractice
     }
   }
   new {
@@ -34,11 +33,10 @@ courses {
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.setup
-      mls.creatingArrays
-      mls.manipulatingArrays
-      mls.collections
+      mls.arrays
+      mls.arrayLists
       mls.iteratingThroughAList
-      mls.arraysAndListsPractice
+      mls.arraysAndArrayListsPractice
     }
   }
   new {
@@ -46,11 +44,10 @@ courses {
     microlessons {
       // add microlessons here, in the order they should be delivered
       mls.setup
-      mls.creatingArrays
-      mls.manipulatingArrays
-      mls.collections
+      mls.arrays
+      mls.arrayLists
       mls.iteratingThroughAList
-      mls.arraysAndListsPractice
+      mls.arraysAndArrayListsPractice
     }
   }
 }

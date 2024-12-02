@@ -3,49 +3,86 @@
   <span class="subhead">Iterating Through a List</span>
 </h1>
 
-**Learning objective:** By the end of this lesson, students will be able to manipulate elements within arrays and array lists focusing on list navigation and data handling.
+**Learning objective:** By the end of this lesson, you'll be able to code for loops using arrays and ArrayLists by understanding it's pecularities.
 
-## The `for` loop
+## An introduction to array-based iterations
+Since arrays are a collection of elements of the same data type, they are handy in iterating `for` loops based on the number of elements in them.
 
-Remember the `for` loop? We used it in the control flow lesson to print something to the command line a set number of times.
+##  `for` loop using an array
 
-> ❓ What's the syntax of a basic `for` loop?
+A normal `for` loop is the traditional way to iterate through arrays. However, you'll uss the `index` to access each element individually and `length` to specify the number of iterations.
 
-The `for` loop is also commonly used with arrays and collections to iterate through each of the elements and do something with each entry.
-
-For example, let's create a list of five movies and iterate through it, printing each one to the command line.
-
-<!-- **Instructor Note**: Get movie suggestions from the class. -->
+Example:
 
 ```java
-  public static void main(String[] args) {
-    ArrayList<String> movieList = new ArrayList<>();
-    movieList.add(/*student suggestion here*/); // x5
-    printMovies(movieList);
-  }
+public class NormalForLoopExample {
+    public static void main(String[] args) {
+        // Declare and initialize an array
+        int[] numbers = {10, 20, 30, 40, 50};
 
-  public static void printMovies(ArrayList<String> movies) {
-    for (int i = 0; i < movies.size(); i++) {
-      System.out.println("where i = " + i + ": " + movies.get(i));
+        // Iterate through the array using a normal for loop
+        for (int i = 0; i < numbers.length; i++) {
+            System.out.println("Element at index " + i + ": " + numbers[i]);
+        }
     }
-  }
-
+}
 ```
-
-To recap, a `for` loop has an initialization stage (where `i` is initialized), a termination condition (which includes the logic for when the loop stops), and an increment stage (which will occur upon the completion of each loop).
 
 ## The enhanced `for` loop
+The enhanced `for` loop (colloquially called a for-each loop) is a simplified way to iterate through arrays. It automatically traverses all elements without requiring an `index`, and is less verbose.
 
-There's also another `for` loop syntax made especially for arrays and lists. This is sometimes referred to as the **enhanced** `for` loop:
-
+Syntax:
 ```java
- for (String movie : movieList) {
-  System.out.println("I love " + movie + "!");
- }
+for (dataType element : array) {
+    // Code block accessing the element
+}
 ```
 
-The enhanced `for` loop is the form recommended by Oracle for arrays and collections.
+Example:
+```java
+public class EnhancedForLoopExample {
+    public static void main(String[] args) {
+        // Declare and initialize an array
+        int[] numbers = {10, 20, 30, 40, 50};
 
-A normal `for` loop is still useful sometimes: It makes it easier to work with the index of each item alongside its value or modify the collection while you're iterating over it. But, if you just need to do something with each element, the enhanced `for` loop is cleaner and more efficient.
+        // Iterate through the array using an enhanced for loop
+        for (int num : numbers) {
+            System.out.println("Number: " + num);
+        }
+    }
+}
+```
 
-> ❓ Why might you want to iterate through an array?
+## The enhanced `for` loop for ArrayLists
+
+The enhanced for loop also works with ArrayLists. It iterates through all the elements in the ArrayLists.
+
+Syntax:
+```java
+for (dataType element : arrayList) {
+    // Access element
+}
+```
+
+Example:
+```java
+import java.util.ArrayList;
+
+public class ArrayListEnhancedForLoopExample {
+    public static void main(String[] args) {
+        // Declare and initialize an ArrayList
+        ArrayList<String> fruits = new ArrayList<>();
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.add("Cherry");
+        fruits.add("Date");
+        fruits.add("Elderberry");
+
+        // Iterate through the ArrayList using an enhanced for loop
+        for (String fruit : fruits) {
+            System.out.println("Fruit: " + fruit);
+        }
+    }
+}
+```
+

@@ -9,23 +9,16 @@ setup = new Template.Microlesson {
   videoUrl = ""
 }
 
-creatingArrays = new Template.Microlesson {
-  friendlyName = "Creating Arrays"
-  dirName = "creating-arrays"
+arrays = new Template.Microlesson {
+  friendlyName = "Arrays"
+  dirName = "arrays"
   type = "Content"
   videoUrl = ""
 }
 
-manipulatingArrays = new Template.Microlesson {
-  friendlyName = "Manipulating Arrays"
-  dirName = "manipulating-arrays"
-  type = "Content"
-  videoUrl = ""
-}
-
-collections = new Template.Microlesson {
-  friendlyName = "Collections"
-  dirName = "collections"
+arrayLists = new Template.Microlesson {
+  friendlyName = "ArrayLists"
+  dirName = "arraylists"
   type = "Content"
   videoUrl = ""
 }
@@ -37,9 +30,9 @@ iteratingThroughAList = new Template.Microlesson {
   videoUrl = ""
 }
 
-arraysAndListsPractice = new Template.Microlesson {
-  friendlyName = "Arrays and Lists Practice"
-  dirName = "arrays-and-lists-practice"
+arraysAndArrayListsPractice = new Template.Microlesson {
+  friendlyName = "Arrays and ArrayLists Practice"
+  dirName = "arrays-and-arraylists-practice"
   type = "Content"
   videoUrl = ""
 }

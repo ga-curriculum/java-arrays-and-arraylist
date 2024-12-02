@@ -5,18 +5,17 @@
 
 ## About
 
-tktk Write a short but descriptive summary of the content in this module.
+We know that variables of primitive data types like `int`, `char`, `float`, `double`, `boolean`, etc. can store a single value. However, in real life computer programs deal with a large number of values. For example, a bank's computerized system needs to store and perform operations on customers numbering thousands. Using primitive data type variables like `int`, `char`, `float`, `double`, `boolean`, to store, for example, each customer's name is not efficient or feasible for the programmer or the program's memory management. There arises a need to move from primitive data types to sophisticated **data structures**. In this module, we will learn how to work with two of the most basic and most used java data structures - **Arrays** and **Array lists**.
 
 ## Content
 
 | Lesson | Est. Delivery Time | Skills |
 | ------ |:------------------:| ------ |
 | [Setup](./setup/README.md) | 10 min | Set up the development environment. |
-| [Creating Arrays](./creating-arrays/README.md) | 20 min | tktk |
-| [Manipulating Arrays](./manipulating-arrays/README.md)| 10 min | tktk |
-| [Collections](./collections/README.md) | 20 min | tktk |
-| [Iterating Through a List](./iterating-through-a-list/README.md) | 15 min | tktk |
-| [Arrays and Array Lists Practice](./arrays-and-lists-practice/README.md) | 15 min | tktk |
+| [Arrays](./arrays/README.md) | 20 min | Coding and manipulating with Java arrays |
+| [ArrayLists](./arrayists/README.md) | 20 min | Coding and manipulating with Java ArrayLists |
+| [Iterating Through a List](./iterating-through-a-list/README.md) | 20 min | Looping contol flow using array and ArrayLists |
+| [Arrays and ArrayLists Practice](./arrays-and-arraylists-practice/README.md) | 20 min | Working with arrays and ArrayLists |
 | **Total content**  | 90 min |  |
 
 ## References

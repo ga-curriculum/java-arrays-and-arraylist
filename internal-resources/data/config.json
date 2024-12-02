@@ -30,8 +30,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Creating Arrays",
-          "dirName": "creating-arrays",
+          "friendlyName": "Arrays",
+          "dirName": "arrays",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -40,18 +40,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Manipulating Arrays",
-          "dirName": "manipulating-arrays",
-          "type": "Content",
-          "skill": "",
-          "learningObjective": "",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Collections",
-          "dirName": "collections",
+          "friendlyName": "ArrayLists",
+          "dirName": "arraylists",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -70,8 +60,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and Lists Practice",
-          "dirName": "arrays-and-lists-practice",
+          "friendlyName": "Arrays and ArrayLists Practice",
+          "dirName": "arrays-and-arraylists-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -119,8 +109,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Creating Arrays",
-          "dirName": "creating-arrays",
+          "friendlyName": "Arrays",
+          "dirName": "arrays",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -129,18 +119,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Manipulating Arrays",
-          "dirName": "manipulating-arrays",
-          "type": "Content",
-          "skill": "",
-          "learningObjective": "",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Collections",
-          "dirName": "collections",
+          "friendlyName": "ArrayLists",
+          "dirName": "arraylists",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -159,8 +139,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and Lists Practice",
-          "dirName": "arrays-and-lists-practice",
+          "friendlyName": "Arrays and ArrayLists Practice",
+          "dirName": "arrays-and-arraylists-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -208,8 +188,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Creating Arrays",
-          "dirName": "creating-arrays",
+          "friendlyName": "Arrays",
+          "dirName": "arrays",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -218,18 +198,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Manipulating Arrays",
-          "dirName": "manipulating-arrays",
-          "type": "Content",
-          "skill": "",
-          "learningObjective": "",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 0
-        },
-        {
-          "friendlyName": "Collections",
-          "dirName": "collections",
+          "friendlyName": "ArrayLists",
+          "dirName": "arraylists",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -248,8 +218,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and Lists Practice",
-          "dirName": "arrays-and-lists-practice",
+          "friendlyName": "Arrays and ArrayLists Practice",
+          "dirName": "arrays-and-arraylists-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
