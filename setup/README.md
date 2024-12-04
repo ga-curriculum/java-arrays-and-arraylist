@@ -21,11 +21,19 @@ Ensure the JDK used is **temurin-17**. This should be the default setting when s
 
 Ensure that the **Add sample code** option is not checked.
 
-After confirming that the options you've selected are correct, select the **Create** button.
+After confirming that the **New Project** window looks similar to the screenshot below, select the **Create** button. The name of the project should be `java-arrays-and-arraylist`, not `untitled`.
 
-Right-click on the <code class="filepath">src/main/java</code> directory and select **New** > **Java Class**.
+![A new project being created in the ~/code/ga/lectures directory, the JDK is temurin-17, and the add sample code option is has been unchecked. The name of the project should be java-arrays-and-arraylist.](./assets/new-project-complete.png)
 
-Name your new class `org.example.Main`, and select the **Class** option from the list. You should be taken to the new <code class="filepath">Main.java</code> file.
+Right-click on the <code class="filepath">src/main/java</code> directory and select **New** > **Java Class**, as shown in the screenshot below:
+
+![The beginnings of a new Java class in the src/main/java directory.](./assets/new-java-class.png)
+
+Name your new class `org.example.Main` as shown below.
+
+![The org.example.Main class being created.](./assets/create-new-java-class.png)
+
+When your **New Java Class** prompt looks like the above, select the **Class** option from the list. You should be taken to the new <code class="filepath">Main.java</code> file.
 
 Add the required `main()` method inside of the `Main` class, including a print statement to confirm our setup worked:
 
@@ -36,6 +44,8 @@ Add the required `main()` method inside of the `Main` class, including a print s
 ```
 
 Run this file now to test that our setup worked. Use the green play button in the top bar, or use <kbd>Ctrl</kbd> + <kbd>R</kbd>.
+
+![Run the Main.java file](./assets/run-file.png)
 
 A **Run** panel will appear at the bottom of the window, and you should see a message: `This works!`
 
