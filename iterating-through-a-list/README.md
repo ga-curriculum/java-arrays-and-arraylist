@@ -1,16 +1,17 @@
 <h1>
-  <span class="headline">Java Arrays and ArrayList</span>
+  <span class="headline">Java Arrays and <code>ArrayList</code></span>
   <span class="subhead">Iterating Through a List</span>
 </h1>
 
-**Learning objective:** By the end of this lesson, you'll be able to code for loops using arrays and ArrayLists by understanding it's pecularities.
+**Learning objective:** By the end of this lesson, you'll be able to code for loops using arrays and `ArrayList`.
 
 ## An introduction to array-based iterations
+
 Since arrays are a collection of elements of the same data type, they are handy in iterating `for` loops based on the number of elements in them.
 
-##  `for` loop using an array
+## `for` loop using an array
 
-A normal `for` loop is the traditional way to iterate through arrays. However, you'll uss the `index` to access each element individually and `length` to specify the number of iterations.
+A normal `for` loop is the traditional way to iterate through arrays. However, you'll use the `index` to access each element individually and the array's `length` to specify the number of iterations.
 
 Example:
 
@@ -29,9 +30,11 @@ public class NormalForLoopExample {
 ```
 
 ## The enhanced `for` loop
-The enhanced `for` loop (colloquially called a for-each loop) is a simplified way to iterate through arrays. It automatically traverses all elements without requiring an `index`, and is less verbose.
+
+The enhanced `for` loop (colloquially called a for-each loop) is a simplified way to iterate through arrays. It automatically traverses all elements without requiring an `index` and is less verbose.
 
 Syntax:
+
 ```java
 for (dataType element : array) {
     // Code block accessing the element
@@ -39,6 +42,7 @@ for (dataType element : array) {
 ```
 
 Example:
+
 ```java
 public class EnhancedForLoopExample {
     public static void main(String[] args) {
@@ -58,6 +62,7 @@ public class EnhancedForLoopExample {
 The enhanced for loop also works with ArrayLists. It iterates through all the elements in the ArrayLists.
 
 Syntax:
+
 ```java
 for (dataType element : arrayList) {
     // Access element
@@ -65,6 +70,7 @@ for (dataType element : arrayList) {
 ```
 
 Example:
+
 ```java
 import java.util.ArrayList;
 
@@ -85,4 +91,3 @@ public class ArrayListEnhancedForLoopExample {
     }
 }
 ```
-

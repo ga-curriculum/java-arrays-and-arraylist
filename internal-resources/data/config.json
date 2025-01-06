@@ -40,8 +40,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "ArrayLists",
-          "dirName": "arraylists",
+          "friendlyName": "<code>ArrayList</code>",
+          "dirName": "arraylist",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -60,8 +60,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and ArrayLists Practice",
-          "dirName": "arrays-and-arraylists-practice",
+          "friendlyName": "Arrays and <code>ArrayList</code> Practice",
+          "dirName": "arrays-and-arraylist-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -119,8 +119,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "ArrayLists",
-          "dirName": "arraylists",
+          "friendlyName": "<code>ArrayList</code>",
+          "dirName": "arraylist",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -139,8 +139,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and ArrayLists Practice",
-          "dirName": "arrays-and-arraylists-practice",
+          "friendlyName": "Arrays and <code>ArrayList</code> Practice",
+          "dirName": "arrays-and-arraylist-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -198,8 +198,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "ArrayLists",
-          "dirName": "arraylists",
+          "friendlyName": "<code>ArrayList</code>",
+          "dirName": "arraylist",
           "type": "Content",
           "skill": "",
           "learningObjective": "",
@@ -218,8 +218,8 @@
           "estimatedDeliveryTimeInMinutes": 0
         },
         {
-          "friendlyName": "Arrays and ArrayLists Practice",
-          "dirName": "arrays-and-arraylists-practice",
+          "friendlyName": "Arrays and <code>ArrayList</code> Practice",
+          "dirName": "arrays-and-arraylist-practice",
           "type": "Content",
           "skill": "",
           "learningObjective": "",

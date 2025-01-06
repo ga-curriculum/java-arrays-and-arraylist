@@ -4,19 +4,23 @@
 </h1>
 
 ## Solutions for arrays and ArrayLists independent practice exercises
+
 ### Challenge 1: Working with `double` arrays
-1. Create an array of double called `tempratures`.
+
+1. Create an array of doubles called `temperatures`.
 2. Add five temperature values measured at five different times of the day.
-3. Use the enhanced `for` loop for calculating the sum of all the temperature values and print it.
-4. Use the `length` property of the array for calculating the average temperature of the day and print it.
+3. Use the enhanced `for` loop to calculate the sum of all the temperature values and print it.
+4. Use the array's `length` property to calculate a day's average temperature and print it.
 
 #### Solution
+
 ```java
 public class TemperatureCalculator {
 
     public static void main(String[] args) {
         // Step 1: Create an array of doubles called 'temperatures'
-        double[] temperatures = new double[5]; // Array to store temperatures measured at different times
+        // Array to store temperatures measured at different times
+        double[] temperatures = new double[5]; 
 
         // Step 2: Add five temperature values measured at five different times of the day
         temperatures[0] = 72.5; // Morning
@@ -33,7 +37,8 @@ public class TemperatureCalculator {
         System.out.println("Sum of temperatures: " + sum);
 
         // Step 4: Calculate the average temperature using the length property of the array
-        double average = sum / temperatures.length; // Divide the sum by the number of elements
+        // Divide the sum by the number of elements
+        double average = sum / temperatures.length;
         System.out.println("Average temperature: " + average);
     }
 }
@@ -47,6 +52,7 @@ public class TemperatureCalculator {
 4. Print the total number of books.
 
 #### Solution
+
 ```java
 import java.util.ArrayList;
 
@@ -54,7 +60,8 @@ public class FavoriteBooks {
 
     public static void main(String[] args) {
         // Step 1: Create an ArrayList to store favorite book titles
-        ArrayList<String> favoriteBooks = new ArrayList<>(); // ArrayList to hold book titles
+        // ArrayList to hold book titles
+        ArrayList<String> favoriteBooks = new ArrayList<>(); 
 
         // Step 2: Add ten book titles to the ArrayList
         favoriteBooks.add("To Kill a Mockingbird");
