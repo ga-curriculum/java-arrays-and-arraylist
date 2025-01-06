@@ -5,7 +5,10 @@
 
 **Learning objective:** By the end of this lesson, you'll be able to write Java programs that use and manipulate arrays and `ArrayList`s.
 
-## Independent practice
+<div class="activity solo-exercise">
+  <h2 class="title"><code>ArrayList</code> and array practice</h2>
+  <span class="minutes">20 min</span>
+</div>
 
 Work through as many of the following challenges as possible in the next 20 minutes. Each should be completed using its own method.
 
